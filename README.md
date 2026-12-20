@@ -7,3 +7,8 @@
 Технологии: HTML5 (семантика, БЭМ), CSS (переменные, Grid, Flexbox, clamp(), media queries, color-mix), JavaScript (переключение темы), шрифт IBM Plex Mono.
 
 Структура: index.html, fonts/, images/, scripts/, styles/ (globals, variables, style, dark, light).
+
+## Ссылки
+
+- Репозиторий: https://github.com/Matbeyka2003/slozhno-sosredotochitsya-matvey_pi231v
+- Опубликованный проект: https://matbeyka2003.github.io/slozhno-sosredotochitsya-matvey_pi231v/

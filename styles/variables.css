@@ -1,0 +1,36 @@
+/*
+  Переменные для вашего проекта
+  и их переопределение под различные устройства
+*/
+
+/* Основная тема — тёмная */
+:root {
+  /* Цвета */
+  --bg-color: #000028;
+  --accent-color: #ff0070;
+  --accent-soft-color: #ff8dcb;
+  --text-color: #f1b2ce;
+  --title-color: #ff0070;
+  --title-shadow-color: #f1b2ce;
+  --section-title-color: #f1b2ce;
+  --rec-color: #ff0070;
+  --decor-border-color: #f1b2ce;
+  --title-decor-text-color: #000028;
+  --theme-control-color: #f1b2ce;
+  --page-bg-image: url(../images/cover-image-dark.png);
+
+  /* Типографика */
+  --font-family: 'IBM Plex mono', monospace;
+  --font-size-s: 0.875rem;
+  --font-size-m: 1rem;
+  --font-size-l: 1.125rem;
+
+  /* Размеры и отступы */
+  --page-padding-inline: 10px;
+  --page-padding-inline-desktop: 20px;
+  --page-padding-block: 20px;
+  --page-padding-block-desktop: 20px;
+  --section-gap: 50px;
+  --section-gap-desktop: 80px;
+  --content-max-width: 1024px;
+}

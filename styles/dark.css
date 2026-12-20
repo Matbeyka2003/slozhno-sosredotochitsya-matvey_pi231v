@@ -1,0 +1,24 @@
+/*
+  Специально для тёмной темы при наличии класса,
+  здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
+:root.theme-dark {
+  /* сохраните этот селектор в приведённом виде.
+    Так стили написанные ниже будут иметь больший вес,
+    чем стили в медиазапросе предпочтений пользователя
+  */
+  --bg-color: #000028;
+  --accent-color: #ff0070;
+  --accent-soft-color: #ff8dcb;
+  --text-color: #f1b2ce;
+  --title-color: #ff0070;
+  --title-shadow-color: #f1b2ce;
+  --section-title-color: #f1b2ce;
+  --rec-color: #ff0070;
+  --decor-border-color: #f1b2ce;
+  --title-decor-text-color: #000028;
+  --theme-control-color: #f1b2ce;
+  --page-bg-image: url(../images/cover-image-dark.png);
+}
